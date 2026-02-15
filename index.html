@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script >
+        function a() {
+            let name = 'fu';
+            let age = 33;
+            let isStudent = true;
+
+            console.log(name);
+            console.log(age);
+            console.log(isStudent);
+
+            console.log(typeof name);
+            console.log(typeof age);
+            console.log(typeof isStudent);
+        }
+
+        a();
+    </script>
+
+    <script>
+        function b() {
+            let score = 10;
+
+            console.log(score);
+
+            score = 25;
+
+            console.log(score);
+        }
+
+        b();
+    </script>
+
+    <script>
+        function c() {
+            let a = 20;
+            let b = 8;
+
+            console.log(a + b);
+            console.log(a - b);
+
+            console.log('20 + 8 = ' + (a + b));
+            console.log('20 - 8 = ' + (a - b));
+
+        }
+
+        c();
+    </script>
+
+    <script>
+        function d() {
+            let x = 9;
+            let y = 3;
+
+            console.log(x * y);
+            console.log(x / y);
+
+            console.log((x * y) / 0);
+            console.log((x / y) / 0);
+        }
+        d();
+    </script>
+
+    <script>
+        function i(){
+            let a = 10;
+            let b = 5;
+            let c = 2;
+
+            console.log(a + b * c);
+            console.log(a + b) * c;
+        }            
+        i();
+    </script>
+
+    <script>
+        function f() {
+            let firstName = "Олена";
+            let lastName = "Коваль";
+
+            console.log(firstName+" "  + lastName);
+            console.log(`${firstName} ${lastName}`);
+        }
+        f();
+    </script>
+
+    <script>
+        function g() {
+            let points = 75;
+            
+            console.log('Кількість балів:' + points);
+
+            console.log("10" + 5);
+            console.log(10 + "5");
+            console.log(10 + 5 + "5");
+        }
+        g();
+    </script>
+
+    <script>
+        function h() {
+            let counter = 5;
+
+
+            console.log(counter++);
+            console.log(++counter);
+        }
+        h();
+    </script>
+
+    <script>
+        function e() {
+            let lives = 3;
+
+            console.log(--lives);
+            console.log(--lives);
+            console.log(--lives);
+
+        }
+        e();
+    </script>
+
+    <script>
+        function j() {
+            let balance = 200;
+            console.log(((((balance + 100)- 50)* 3)/ 5));
+
+        }
+        j();
+    </script>
+
+    <script>
+        function sum(a, b) {
+            return a + b;
+        }
+        console.log(sum(5, 3));
+        console.log(sum(7, 9));
+    </script>
+
+    <script>
+        function getFullName(firstName, lastName) {
+            return `${firstName} ${lastName}`
+        }
+
+        console.log('мене звати' + getFullName('dfghjk', 'sdfghjk'));
+
+        getFullName();
+    </script>
+
+    <script>
+        function calculate(a, b, operator){
+            switch (operator) {
+                case '+':
+                    return a + b;
+                    break;
+                case '-':
+                    return a - b;
+                case '*':
+                    return a * b;
+                case '/':
+                    return a / b;
+                default:
+                    return 'Невідомий оператору';
+            }
+        }
+    </script>
+</body>
+</html>
